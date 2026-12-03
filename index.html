@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clayton County Roleplay | ER:LC Community</title>
+  <meta name="description" content="">
+  <meta name="theme-color" content="#0e0f12">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="nav">
+    <a class="brand" href="#top">
+      <img id="navLogo" alt="" width="34" height="34">
+      <span><b id="navNameTop"></b> <span id="navNameBottom"></span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <nav class="links" id="navLinks"></nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" id="navDiscord" href="#">Discord</a>
+      <a class="btn btn-solid" id="navPlay" href="#">Join Server</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-text">
+        <p class="online"><b id="onlineCount">-</b> online in the Discord</p>
+        <h1><span id="heroTop"></span><span class="outline" id="heroBottom"></span></h1>
+        <p class="lead" id="tagline"></p>
+        <div class="row">
+          <a class="btn btn-solid" id="heroDiscord" href="#">Join the Discord</a>
+          <span class="code">Server code <b id="serverCode"></b></span>
+        </div>
+      </div>
+      <img class="hero-logo" id="heroLogo" alt="">
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+    <p class="ticker-sentence" id="tickerSentence"></p>
+
+    <!-- ROLES -->
+    <section class="block">
+      <h2 id="rolesTitle"></h2>
+      <p class="sub" id="rolesText"></p>
+      <div class="cards" id="roles"></div>
+    </section>
+
+    <!-- LIVE STATS -->
+    <section class="block">
+      <h2 id="liveTitle"></h2>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <!-- TECH -->
+    <section class="block" id="tech">
+      <h2 id="techTitle"></h2>
+      <ol class="tech" id="techList"></ol>
+      <div class="row" id="techButtons"></div>
+      <img class="scene" id="sceneImg" alt="" hidden>
+    </section>
+
+    <!-- DEPARTMENTS -->
+    <section class="block" id="departments">
+      <h2 id="deptTitle"></h2>
+      <div class="cards" id="deptList"></div>
+    </section>
+
+    <!-- HELP -->
+    <section class="block" id="help">
+      <h2 id="helpTitle"></h2>
+      <div class="pills" id="helpList"></div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <h2 id="ctaTitle"></h2>
+      <p class="sub"><b id="memberCount">-</b> members are already in. Server code <b id="ctaCode"></b></p>
+      <div class="row center">
+        <a class="btn btn-solid" id="ctaPlay" href="#">Play now</a>
+        <a class="btn btn-ghost" id="ctaDiscord" href="#">Join the Discord</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top">
+          <img id="footLogo" alt="" width="34" height="34">
+          <span><b id="footNameTop"></b> <span id="footNameBottom"></span></span>
+        </a>
+        <p class="muted" id="footBlurb"></p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul id="footExplore"></ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul id="footConnect"></ul>
+      </div>
+    </div>
+    <p class="copy muted" id="copyright"></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
